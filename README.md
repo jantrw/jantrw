@@ -16,15 +16,11 @@
 
   - [skills](https://github.com/jantrw/skills), a collection of agent skills for general work and coding/tech workflows.
 
-  - [traffic-sign-detector](https://github.com/jantrw/traffic-sign-detector), a <u><strong>machine-learning and computer-vision</strong></u> project for detecting and classifying German traffic signs (bounding boxes + class names).                                                                                                                               
+  - [traffic-sign-detector](https://github.com/jantrw/traffic-sign-detector), a <u><strong>machine-learning and computer-vision</strong></u> project for detecting and classifying German traffic signs (bounding boxes + class names).                                                                                                                         
 
   - [SmarTown](https://github.com/fes-wiesbaden/smartown), a university <u><strong>IoT smart-city project</strong></u> built with ESP32, MQTT, Spring Boot, and Vue for live web control, automation, and sensor-driven city modules.
 
-  - [car-fuel-live](https://github.com/jantrw/car-fuel-live), an open-source public web app for finding <u><strong>live fuel prices</strong></u> around a user's city in Germany and nearby Europe.
-
   - [SpaceLinker](https://github.com/jantrw/SpaceLinker), a Java-based <u><strong>Discord bot integrating NASA APIs</strong></u> for APOD, ISS tracking, and slash-command-based interactions.
-
-  - Agents and Workflows with [Codex](https://openai.com/codex) and [Claude Code](https://www.anthropic.com/product/claude-code).
 
 ---
 
