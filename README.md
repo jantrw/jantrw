@@ -18,7 +18,7 @@
 
   - [traffic-sign-detector](https://github.com/jantrw/traffic-sign-detector), a <u><strong>machine-learning and computer-vision</strong></u> project for detecting and classifying German traffic signs (bounding boxes + class names).                                                                                                                         
 
-  - [SmarTown](https://github.com/fes-wiesbaden/smartown), a university <u><strong>IoT smart-city project</strong></u> built with ESP32, MQTT, Spring Boot, and Vue for live web control, automation, and sensor-driven city modules.
+  - [Schülerzeiterfassung](https://github.com/fes-wiesbaden/p4-gr5_schuelerzeiterfassung), a **chip-based time-tracking system** that automatically records **late student arrivals**, saving teachers from copying entries from paper lists into the class register.
 
   - [SpaceLinker](https://github.com/jantrw/SpaceLinker), a Java-based <u><strong>Discord bot integrating NASA APIs</strong></u> for APOD, ISS tracking, and slash-command-based interactions.
 
